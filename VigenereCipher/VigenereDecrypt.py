@@ -5,14 +5,23 @@ plaintext_list = []
 key_list = []
 encrypted_list = []
 
+plaintext = plaintext.upper()
+key = key.upper()
+
 for char in plaintext:
     plaintext_list.append(char)
 
 for char in key:
     key_list.append(char)
 
+index_value = 0
+
 for char in plaintext_list:
-    for index in key_list:
+    index = key_list[index_value]
+    if ord(char) < 65 or ord(char) > 90:
+        encrypted_list.append(char)
+        index_value += 1
+    else:
         temp_plaintext = ord(char)
         temp_key = ord(index)
         temp_plaintext -= 65
@@ -22,6 +31,7 @@ for char in plaintext_list:
         temp_plaintext += 65
         encrypted_letter = chr(temp_plaintext)
         encrypted_list.append(encrypted_letter)
+        index_value += 1
 
 encrypted_word = "".join(encrypted_list)
 
