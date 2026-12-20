@@ -1,5 +1,5 @@
-plaintext = input("What is the Text You Want to Encrypt: ")
-key = input("What Key Will Be Used: ")
+plaintext = input("What is the Text You Want to Decrypt: ")
+key = input("What Was the Key Used to Encrypt: ")
 
 plaintext_list = []
 key_list = []
@@ -25,7 +25,7 @@ for char in plaintext_list:
         temp_key = ord(index)
         temp_plaintext -= 65
         temp_key -= 65
-        temp_plaintext += temp_key
+        temp_plaintext -= temp_key
         temp_plaintext %= 26
         temp_plaintext += 65
         encrypted_letter = chr(temp_plaintext)
@@ -34,4 +34,4 @@ for char in plaintext_list:
 
 encrypted_word = "".join(encrypted_list)
 
-print(f"Encrypted Word: {encrypted_word}.")
+print(f"Decrypted Word: {encrypted_word}.")
