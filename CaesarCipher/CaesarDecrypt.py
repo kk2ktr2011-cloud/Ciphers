@@ -12,12 +12,12 @@ for char in encrypted_text:
     else:
         index = ord(char)
         index -= 65
-        index += shift
+        index -= shift
         index %= 26
         index += 65
         index = chr(index)
-        encrypted_list.append(index)
+        plaintext_list.append(index)
 
-encrypted_word = "".join(encrypted_list) # Turns the List Into A String
+encrypted_word = "".join(plaintext_list) # Turns the List Into A String
 
 print(f"Encrypted Text {encrypted_word}.")
