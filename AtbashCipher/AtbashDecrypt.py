@@ -1,10 +1,10 @@
-plain_text = input("What Text Would You Like to Decrypt: ") # From the Other Program
+encrypted_text = input("What Text Would You Like to Decrypt: ") # From the Other Program
 
 plaintext_list = []
 
-plain_text = plain_text.upper()
+encrypted_text = encrypted_text.upper()
 
-for char in plain_text:
+for char in encrypted_text:
     if ord(char) < 65 or ord(char) > 90:
         plaintext_list.append(char)
     else:
@@ -14,6 +14,6 @@ for char in plain_text:
         index += 65
         plaintext_list.append(chr(index))
 
-encrypted_word = "".join(plaintext_list) # Turns the List Into A String
+decrypted_word = "".join(plaintext_list) # Turns the List Into A String
 
-print(f"Decrypted Text: {encrypted_word}.")
+print(f"Decrypted Text: {decrypted_word}.")
