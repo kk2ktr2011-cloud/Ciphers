@@ -1,25 +1,25 @@
-plaintext = input("What is the Text You Want to Decrypt: ") # From other program
+encryptedtext = input("What is the Text You Want to Decrypt: ") # From other program
 key = input("What Was the Key Used to Encrypt: ") # Need to remember key
 
-plaintext_list = []
-key_list = []
 encrypted_list = []
+key_list = []
+decrypted_list = []
 
-plaintext = plaintext.upper()
+encryptedtext = encryptedtext.upper()
 key = key.upper()
 
-for char in plaintext:
-    plaintext_list.append(char)
+for char in encryptedtext:
+    encrypted_list.append(char)
 
 for char in key:
     key_list.append(char)
 
 index_value = 0
 
-for char in plaintext_list:
+for char in encrypted_list:
     index = key_list[(index_value  % len(key_list))]
     if ord(char) < 65 or ord(char) > 90:
-        encrypted_list.append(char)
+        decrypted_list.append(char)
     else:
         temp_plaintext = ord(char)
         temp_key = ord(index)
@@ -29,9 +29,9 @@ for char in plaintext_list:
         temp_plaintext %= 26
         temp_plaintext += 65
         encrypted_letter = chr(temp_plaintext)
-        encrypted_list.append(encrypted_letter)
+        decrypted_list.append(encrypted_letter)
         index_value += 1 
 
-encrypted_word = "".join(encrypted_list)
+decrypted_word = "".join(decrypted_list)
 
-print(f"Decrypted Word: {encrypted_word}.")
+print(f"Decrypted Word: {decrypted_word}.")
