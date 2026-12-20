@@ -20,7 +20,6 @@ for char in plaintext_list:
     index = key_list[(index_value  % len(key_list))]
     if ord(char) < 65 or ord(char) > 90:
         encrypted_list.append(char)
-        index_value += 1
     else:
         temp_plaintext = ord(char)
         temp_key = ord(index)
