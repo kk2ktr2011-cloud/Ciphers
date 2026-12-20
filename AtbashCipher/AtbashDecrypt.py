@@ -1,4 +1,4 @@
-plain_text = input("What Text Would You Like to Encrypt: ")
+plain_text = input("What Text Would You Like to Decrypt: ")
 
 encrypted_list = []
 
@@ -16,4 +16,4 @@ for char in plain_text:
 
 encrypted_word = "".join(encrypted_list) # Turns the List Into A String
 
-print(f"Encrypted Text: {encrypted_word}.")
+print(f"Decrypted Text: {encrypted_word}.")
