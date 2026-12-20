@@ -10,7 +10,7 @@ for char in plain_text:
     else:
         index = ord(char)
         index -= 65
-        index = 26 - index
+        index = 25 - index
         index += 65
         encrypted_list.append(chr(index))
 
