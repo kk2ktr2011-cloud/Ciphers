@@ -1,5 +1,5 @@
-plaintext = input("What is the Text You Want to Decrypt: ")
-key = input("What Was the Key Used to Encrypt: ")
+plaintext = input("What is the Text You Want to Decrypt: ") # From other program
+key = input("What Was the Key Used to Encrypt: ") # Need to remember key
 
 plaintext_list = []
 key_list = []
