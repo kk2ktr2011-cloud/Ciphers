@@ -21,14 +21,14 @@ for char in encrypted_list:
     if ord(char) < 65 or ord(char) > 90:
         decrypted_list.append(char)
     else:
-        temp_plaintext = ord(char)
+        temp_cipher = ord(char)
         temp_key = ord(index)
-        temp_plaintext -= 65
+        temp_cipher -= 65
         temp_key -= 65
-        temp_plaintext -= temp_key
-        temp_plaintext %= 26
-        temp_plaintext += 65
-        encrypted_letter = chr(temp_plaintext)
+        temp_cipher -= temp_key
+        temp_cipher %= 26
+        temp_cipher += 65
+        encrypted_letter = chr(temp_cipher)
         decrypted_list.append(encrypted_letter)
         index_value += 1 
 
