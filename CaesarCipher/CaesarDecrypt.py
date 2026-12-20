@@ -20,4 +20,4 @@ for char in encrypted_text:
 
 encrypted_word = "".join(plaintext_list) # Turns the List Into A String
 
-print(f"Encrypted Text {encrypted_word}.")
+print(f"Plain Text {encrypted_word}.")
